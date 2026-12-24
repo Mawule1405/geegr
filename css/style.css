@@ -713,6 +713,44 @@ footer small {
   }
 }
 
+/* ---------- Signature du réalisateur ---------- */
+
+.signature {
+  background: #061433;
+  color: #c9d6f2;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.signature .in {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 40px;
+  padding-block: 14px;
+}
+.signature strong {
+  color: #fff;
+  white-space: nowrap;
+}
+.signature ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.signature a {
+  display: inline-block;
+  padding-block: 11px;
+  color: inherit;
+  text-underline-offset: 4px;
+}
+.signature a:hover {
+  color: #fff;
+}
+
 /* ---------- Utilitaires ---------- */
 
 .sprite {
